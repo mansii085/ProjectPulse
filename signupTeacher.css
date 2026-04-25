@@ -1,0 +1,107 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: url(photo10.jpg) no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+}
+
+.logo{
+    background-image: url(abeslogo.jpg);
+    border-radius: 100%;
+    position: absolute;
+    justify-content: center;
+    display: flex;
+    background-position: center ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: -350px;
+    height: 100px;
+    width: 100px;
+
+    animation-name: fadeIn;
+    -webkit-animation-name: fadeIn;
+    animation-duration: 1.25s;
+    -webkit-animation-duration: 1.25s;
+    animation-timing-function: ease-in-out;
+    -webkit-animation-timing-function: ease-in-out;
+    visibility: visible !important;
+
+
+}
+
+.signup-container {
+    background-color: rgba(255, 255, 255, 0.644);
+    border-radius: 10px;
+    box-shadow: 5px 5px 20px rgba(230, 172, 172, 0.973);
+    padding: 40px;
+    width: 250px;
+    text-align: center;
+    margin-top: 90px;
+
+    animation-name: fadeIn;
+    -webkit-animation-name: fadeIn;
+    animation-duration: 1.0s;
+    -webkit-animation-duration: 1.0s;
+    animation-timing-function: ease-in-out;
+    -webkit-animation-timing-function: ease-in-out;
+    visibility: visible !important;
+}
+
+@keyframes fadeIn {
+    0% {
+        transform: scale(0);
+        opacity: 0.0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.signup-container h2 {
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.signup-container input[type="text"],
+.signup-container input[type="email"],
+.signup-container input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    padding-right: 0px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.signup-container button {
+    width: 105%;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.signup-container button:hover {
+    background-color: #444343;
+}
+
+.login-link {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.login-link a {
+    color: #0066cc;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mentor Page</title>
+    <link rel="stylesheet" href="mentor_home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <div class="header"><i class="fa fa-code"></i> Mentor 
+        <div class="bell"><i class="fa fa-bell-o"></i></div>
+
+    </div>
+    <div class="content">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <a href="teacher_page.html" class="sidebar-item active"><i class="fa fa-fw fa-home"></i> Home</a><br><br>
+            <a href="#" class="sidebar-item" onclick="loadPage('posts')"><i class="fa fa-list-alt"></i> Posts</a><br><br>
+            <a href="#" class="sidebar-item" onclick="loadPage('meetings')"><i class="fa fa-users"></i> Meetings</a><br><br>
+            <a href="#" class="sidebar-item" onclick="loadPage('mentees')"><i class="fa fa-graduation-cap"></i> Mentees</a><br><br>
+            <a href="#" class="sidebar-item" onclick="loadPage('chats')"><i class="fa fa-commenting"></i> Chats</a><br><br>
+            <a href="#" class="sidebar-item" onclick="loadPage('profile')"><i class="fa fa-user-circle"></i> Profile</a><br><br>
+            <a href="#" class="sidebar-item" onclick="loadPage('logout')"><i class="fa fa-sign-out"></i> Logout</a><br><br>
+        </div>
+
+        <!-- Content Area -->
+        <div class="home-con" id="content">
+            <div class="wel">
+                <h1>Welcome!</h1>
+            </div>
+            <div class="desc">
+                <i class="fa fa-graduation-cap icon" style="font-size: 50px;"></i>
+                <h1>Total Mentees</h1>
+            </div>
+            <div class="desc">
+                <i class="fa fa-list-alt icon" style="font-size: 50px;"></i>
+                <h1>Total Posts</h1>
+            </div>
+            <div class="desc">
+                <i class="fa fa-commenting icon" style="font-size: 50px;"></i>
+                <h1>Total Chats</h1>
+            </div>
+        </div>
+    </div>
+
+    <script src="mentor_page.js"></script>
+</body>
+</html>
+

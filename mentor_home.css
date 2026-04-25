@@ -1,0 +1,97 @@
+* {
+    overflow: hidden;
+}
+
+.header {
+    font-size: 30px;
+    padding: 20px;
+    border-bottom: 2px solid #cccccc;
+}
+
+.content {
+    display: flex;
+}
+
+.sidebar {
+    width: 200px;
+    height: 100vh;
+    border-right: 1px solid #cccccc;
+    padding-top: 20px;
+}
+
+.sidebar a {
+    padding: 10px;
+    color: rgb(17, 16, 16);
+    text-decoration: none;
+    font-size: 18px;
+    display: block;
+}
+
+.sidebar a:hover {
+    background-color: #ececec;
+}
+
+.sidebar-item {
+    padding: 20px;
+    font-size: 20px;
+}
+
+.sidebar-item.active {
+    background-color: #ececec;
+}
+
+.home-con {
+    flex-grow: 1;
+    padding: 20px;
+    background-color: #ececec;
+}
+.wel {
+    font-size: 32px;
+    color: #333;
+    animation: slideFromLeft 1s ease forwards;
+    opacity: 0;
+}
+.bell{
+    margin-top: -40px;
+    margin-left: 1250px;
+}
+
+.desc {
+    margin-top: 60px;
+    margin-left: 10px;
+    width: 340px;
+    height: 250px;
+    padding: 5px;
+    display: inline-block;
+    border-radius: 40px;
+    background-image: linear-gradient(180deg, rgb(190, 187, 187), rgb(83, 66, 57));
+    animation: slideFromLeft 1.75s ease forwards;
+    opacity: 0;
+}
+
+.desc h1 {
+    margin-top: 90px;
+    margin-left: 18px;
+}
+
+.icon {
+    margin-top: 40px;
+    margin-left: 20px;
+}
+*{
+    transition: 0.2s;
+}
+.desc:hover{
+    transform: scale(1.05);
+}
+
+@keyframes slideFromLeft {
+    0%{
+      opacity: 0;
+      transform: translateX(-100%);
+    }
+    100%{
+      opacity: 1;
+      transform: translatex(0);
+    }
+}

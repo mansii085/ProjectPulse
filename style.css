@@ -1,0 +1,87 @@
+body{
+  background: url(integral-project-management-cover-erpo8ef1af3wuquu-2.jpg) no-repeat center center/cover;
+  height: 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.heading{
+  font-size: 170px ;
+  color: rgb(248, 248, 243);
+  text-align: left;
+  text-shadow: 9px 9px 7px rgb(105, 74, 27);
+  margin: 0;
+}
+.tagline{
+  font-size: 60px;
+  color: rgb(248, 248, 243);
+  margin-top: -170px;
+  margin-bottom: 250px;
+  margin-left: 200px;
+}
+
+.heading , .tagline{
+  animation: slideFromLeft 2s ease forwards;
+  opacity: 0;
+}
+
+@keyframes slideFromLeft {
+  0%{
+    opacity: 0;
+    transform: translateX(-100%);
+  }
+  100%{
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.navbar {
+  width: 100%;
+  overflow: auto;
+}
+  
+.navbar a {
+  float: right;
+  text-align: center;
+  padding: 12px;
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+}
+  
+.navbar a:hover {
+  background-color: #754007;
+}
+  
+.active {
+  background-color: #754007;
+}
+  
+/* @media screen and (max-width: 500px) {
+  .navbar a {
+    float: none;
+    display: block;
+  }
+} */
+
+/* .heading, .tagline {
+  color: #fff;
+  animation: glow 1s ease-in-out infinite alternate;
+} */
+  
+/* @-webkit-keyframes glow {
+    from {
+      text-shadow: 0 0 20px #fff, 0 0 40px #fff, 0 0 60px #101111, 0 0 80px #2e2f30,
+      0 0 100px #2f3030, 0 0 120px #373838, 0 0 140px #353636;
+    }
+    
+    to {
+      text-shadow: 0 0 50px #fff, 0 0 10px #e9ab5b, 0 0 20px #a16920, 0 0 30px #e4cb40,
+      0 0 40px #c7a036, 0 0 50px #f5be76, 0 0 60px #8b6d36;
+    }
+} */

@@ -1,0 +1,74 @@
+*{
+    transition: 0.4s;
+}
+.messaging-box {
+    margin-top: 30px;
+    margin-left: 400px;
+    margin-bottom: 60px;
+    height: 450px;
+    width: 400px;
+    background: #fdfdfd;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 8px 15px 15px rgba(0, 0, 0, 0.925);
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+
+.messages {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    background: #fdfdfd;
+}
+
+.messages .message {
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 10px;
+    max-width: 70%;
+}
+
+.messages .message.user {
+    background: #007bff;
+    color: #fff;
+    margin-left: auto;
+}
+
+.messages .message.bot {
+    background: #b4b4b4;
+    color: #f1efef;
+    margin-right: auto;
+}
+
+.message-input {
+    display: flex;
+    padding: 10px;
+    border-top: 1px solid #ffffff;
+}
+
+.message-input input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.message-input button {
+    background: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    margin-left: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.message-input button:hover {
+    background: #0056b3;
+}

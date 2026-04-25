@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    background: url(photo10.jpg)no-repeat center center/cover;
+}
+
+.logo{
+    background-image: url(abeslogo.jpg);
+    border-radius: 100%;
+    position: absolute;
+    justify-content: center;
+    display: flex;
+    background-position: center ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: -400px;
+    height: 100px;
+    width: 100px;
+
+    animation-name: fadeIn;
+    -webkit-animation-name: fadeIn;
+    animation-duration: 1.25s;
+    -webkit-animation-duration: 1.25s;
+    animation-timing-function: ease-in-out;
+    -webkit-animation-timing-function: ease-in-out;
+    visibility: visible !important;
+}
+
+.login-container {
+    background-color: rgba(255, 255, 255, 0.644);
+    padding: 60px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 20px rgba(230, 172, 172, 0.973);
+    width: 400px;
+    text-align: center;    
+    animation-name: fadeIn;
+    -webkit-animation-name: fadeIn;
+    animation-duration: 1.0s;
+    -webkit-animation-duration: 1.0s;
+    animation-timing-function: ease-in-out;
+    -webkit-animation-timing-function: ease-in-out;
+    visibility: visible !important;
+        
+}
+
+@keyframes fadeIn {
+    0% {
+        transform: scale(0);
+        opacity: 0.0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.login-container button:hover {
+    background-color: #444343;
+}
+
+h1 {
+    margin-bottom: 10px;
+    color: #1a1919;
+}
+
+.input-field {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 30px;
+    font-size: 16px;
+}
+
+.remember-me {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.remember-me input {
+    margin-right: 8px;
+}
+.forgot-password {
+    margin-left: auto;
+    font-size: 14px;
+    color: #222222;
+}
+
+.sign-in-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.sign-up {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.sign-up a {
+    color: #222222;
+    text-decoration: none;
+}
+
+.sign-up a:hover {
+    text-decoration: underline;
+}

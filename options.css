@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+h2{
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    background: url(photo10.jpg)no-repeat center center/cover;
+}
+
+.logo{
+    background-image: url(abeslogo.jpg);
+    border-radius: 100%;
+    position: absolute;
+    justify-content: center;
+    display: flex;
+    background-position: center ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: -180px;
+    height: 100px;
+    width: 100px;
+
+    animation-name: fadeIn;
+    -webkit-animation-name: fadeIn;
+    animation-duration: 1.25s;
+    -webkit-animation-duration: 1.25s;
+    animation-timing-function: ease-in-out;
+    -webkit-animation-timing-function: ease-in-out;
+    visibility: visible !important;
+}
+
+@keyframes fadeIn {
+    0% {
+        transform: scale(0);
+        opacity: 0.0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.login-container {
+    background-color: rgba(255, 255, 255, 0.644);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 20px rgba(230, 172, 172, 0.973);
+    width: 450px;
+    text-align: center;
+    margin-top: 100px;
+    
+    animation-name: fadeIn;
+    -webkit-animation-name: fadeIn;
+    animation-duration: 1.25s;
+    -webkit-animation-duration: 1.25s;
+    animation-timing-function: ease-in-out;
+    -webkit-animation-timing-function: ease-in-out;
+    visibility: visible !important;
+}
+
+.login-container button:hover {
+    background-color: #444343;
+}
+
+.sign-in-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+.navbar {
+  width: 100%;
+  overflow: auto;
+}
+  
+.navbar a {
+  float: right;
+  text-align: center;
+  text-shadow: 9px 9px 7px rgb(105, 74, 27);
+  padding: 12px;
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+}
+  
+.navbar a:hover {
+  background-color: #754007;
+}
+  
+.active {
+  background-color: #754007;
+}
+  
+@media screen and (max-width: 500px) {
+  .navbar a {
+    float: none;
+    display: block;
+  }
+}

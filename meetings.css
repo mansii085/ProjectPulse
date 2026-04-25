@@ -1,0 +1,88 @@
+*{
+    transition: 0.4s;
+}
+.container{
+    align-items: center;
+    justify-content: center;
+    width: 400px;
+    height: 410px;    
+    /* background-color: #d4d2d2; */
+    background-image: linear-gradient(180deg, rgb(190, 187, 187), rgb(109, 90, 80));
+    border-radius: 25px;
+    box-shadow: 10px 20px 20px rgba(0, 0, 0, 0.925);
+    padding: 15px;
+    text-align: center;
+    margin-left: 300px;
+    margin-top: 50px;
+}
+
+.first {
+    width : 360px;
+    height: 30px;
+    border: 1px solid black;
+    background-color: white;
+    text-align: center;
+    font-size: 25px;
+    border-radius: 15px;
+    margin-left: 20px;
+}
+#meeting{
+    height: 200px;
+    width: 350px;
+    border-radius: 15px;
+}
+
+#meetingLink{
+    height: 20px;
+    width: 350px;
+    border-radius: 15px;
+}
+.link{
+    position: absolute;
+    margin-left: -30px;
+    margin-top: 4px;
+
+}
+
+#dateTime{
+    height: 20px;
+    width: 350px;
+    border-radius: 15px;
+}
+
+.but button{
+    width: 360px;
+    padding: 10px;
+    background-color: rgb(14, 154, 247);
+    color: white;
+    border: none;
+    border-radius: 15px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.but button:hover {
+    background-color: #acb4b8;
+    color: black;
+}
+.but i{
+    position: absolute;
+    margin-left: 125px;
+    margin-top: 8px;
+    color: white;
+}
+.but i :hover{
+    color: black;
+}
+
+.cal{
+    position: absolute;
+    margin-top: 4px;
+    margin-left: -50px;
+}
+.clo{
+    position: absolute;
+    margin-top: 4px;
+    margin-left: -30px;
+
+}
